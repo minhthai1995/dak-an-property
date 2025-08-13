@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Đak An Property Website
+
+A modern, responsive website for premium coastal real estate in Da Nang, Vietnam. Features bilingual support (English/Vietnamese), interactive maps, property details, and contact forms.
+
+## Features
+
+- **Bilingual Support**: Toggle between English and Vietnamese languages
+- **Interactive Hero Section**: Image carousel with property highlights
+- **Property Details**: Comprehensive tabbed information layout
+- **Interactive Maps**: Google Maps integration with property location
+- **Landmarks Section**: Nearby amenities and distances
+- **Contact Form**: Validated form with React Hook Form and Zod
+- **Responsive Design**: Mobile-first design with Tailwind CSS
+- **SEO Optimized**: Meta tags, structured data, and Open Graph support
+- **Modern Animations**: Smooth transitions with Framer Motion
+
+## Tech Stack
+
+- **Next.js 15** - React framework with App Router
+- **TypeScript** - Type safety and better DX
+- **Tailwind CSS** - Utility-first CSS framework
+- **Framer Motion** - Smooth animations and transitions
+- **React Hook Form** - Form handling and validation
+- **Zod** - Runtime type validation
+- **Swiper.js** - Modern slider/carousel
+- **Lucide React** - Beautiful SVG icons
 
 ## Getting Started
 
-First, run the development server:
+1. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+2. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+3. **Open your browser:**
+   Navigate to [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `npm run dev` - Start development server with Turbopack
+- `npm run build` - Build the application for production
+- `npm run start` - Start the production server
+- `npm run lint` - Run ESLint for code quality
 
-## Learn More
+## Property Information
 
-To learn more about Next.js, take a look at the following resources:
+**Location:** Vo Nguyen Giap Street, Dien Ban Dong Ward, Da Nang City
+**GPS Coordinates:** 15°55'32.5"N 108°19'08.4"E
+**Total Area:** 7,990 m²
+**Legal Status:** Full documentation (Certificate CC827974)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Key Features:
+- Adjacent to Four Seasons Resort The Nam Hai
+- 450m from Ha My Beach
+- Tourism development land with building rights
+- Maximum 25 floors, 25% building density
+- Potential for 12,211.4 m² total development
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Contact Information
 
-## Deploy on Vercel
+**Ha Ngo** - Property Consultant
+- Phone: +84 789 223 153 (WhatsApp/Zalo)
+- Email: thikhanhha.ngo@gmail.com
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The website is optimized for static deployment on platforms like:
+- Vercel (recommended)
+- Netlify
+- GitHub Pages
+- Any static hosting provider
+
+## Customization
+
+### Adding New Images
+Replace the placeholder images in the hero carousel by updating the `propertyImages` array in `/src/components/hero-section.tsx`
+
+### Language Support
+Add new language translations by extending the `translations` objects in each component.
+
+### Styling
+Modify the Tailwind CSS configuration in `tailwind.config.js` or update the CSS variables in `src/app/globals.css`
+
+## License
+
+© 2024 Đak An Tourism and Service Co., Ltd. All rights reserved.
